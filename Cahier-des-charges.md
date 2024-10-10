@@ -1,6 +1,13 @@
 # Cahier des charges
 ## Contexte du projet
-L'objectif est de créer une page GitHub fonctionnelle permettant la gestion d'équipes de Pokémon. L'application devra inclure des fonctionnalités de création, modification et suppression d'équipes ainsi que la visualisation de leurs caractéristiques (forces, faiblesses, niveaux, etc.). Des fonctionnalités secondaires permettront d'améliorer l'expérience utilisateur avec un système de recherche, l'affichage des sprites des Pokémon, la gestion des statistiques supplémentaires, et la gestion des attaques.
+Dans le carde du cours "Développement Web I" nous devons réalisé un site en utilisant le framework Laravel. Le site devra posséder une base de données avec laquelle il communiquera.
+
+L'objectif est de créer un site web permettant la gestion d'équipes de Pokémon. L'application devra inclure des fonctionnalités de création, modification et suppression d'équipes ainsi que la visualisation de leurs caractéristiques (forces, faiblesses, niveaux, etc.). Des fonctionnalités secondaires permettront d'améliorer l'expérience utilisateur avec un système de recherche, l'affichage des sprites des Pokémon, la gestion des statistiques supplémentaires, et la gestion des attaques.
+
+## Technologies
+- Laravel
+- HTML/CSS/Javascript
+- Base de données SQL
 
 ## Objectifs principaux
 ### Gestion des utilisateurs
