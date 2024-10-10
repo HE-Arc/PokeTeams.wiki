@@ -1,5 +1,4 @@
 # Cahier des charges
-Cahier des Charges : Page GitHub - Gestion d'Équipes Pokémon
 ## Contexte du projet
 L'objectif est de créer une page GitHub fonctionnelle permettant la gestion d'équipes de Pokémon. L'application devra inclure des fonctionnalités de création, modification et suppression d'équipes ainsi que la visualisation de leurs caractéristiques (forces, faiblesses, niveaux, etc.). Des fonctionnalités secondaires permettront d'améliorer l'expérience utilisateur avec un système de recherche, l'affichage des sprites des Pokémon, la gestion des statistiques supplémentaires, et la gestion des attaques.
 
