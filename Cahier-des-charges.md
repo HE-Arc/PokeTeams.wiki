@@ -9,13 +9,9 @@ Inscription/Connexion utilisateur :
 - Les utilisateurs devront pouvoir créer un compte ou se connecter à un compte existant via un système de gestion d'identité (e.g. email et mot de passe).
 - Chaque utilisateur aura accès à son propre espace, où il pourra gérer ses équipes.
 ### Menus et design de base
-Tableau de bord : 
 - Visualisation rapide des équipes créées.
-Création d’équipe : 
 - Page dédiée à la création d'une nouvelle équipe.
-Modifier une équipe : 
 - Interface pour modifier une équipe existante.
-Gestion utilisateur :
 - Accès aux paramètres de compte.
 ### Création, modification et suppression d’une équipe
 Créer une équipe :
