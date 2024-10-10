@@ -4,7 +4,6 @@ L'objectif est de créer une page GitHub fonctionnelle permettant la gestion d'�
 
 ## Objectifs principaux
 ### Gestion des utilisateurs
-Inscription/Connexion utilisateur :
 - Les utilisateurs devront pouvoir créer un compte ou se connecter à un compte existant via un système de gestion d'identité (e.g. email et mot de passe).
 - Chaque utilisateur aura accès à son propre espace, où il pourra gérer ses équipes.
 ### Menus et design de base
