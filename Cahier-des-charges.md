@@ -13,26 +13,18 @@ Inscription/Connexion utilisateur :
 - Interface pour modifier une équipe existante.
 - Accès aux paramètres de compte.
 ### Création, modification et suppression d’une équipe
-Créer une équipe :
 - Formulaire permettant de choisir les Pokémon pour une équipe (jusqu'à 6).
 - Les équipes seront enregistrées pour chaque utilisateur.
-Modifier une équipe :
 - Interface pour éditer les membres de l'équipe (changer de Pokémon, ajuster les statistiques ou autres propriétés).
-Supprimer une équipe :
 - Option permettant de supprimer une équipe créée par l'utilisateur.
 ### Visualisation des propriétés d’une équipe
-Caractéristiques d’une équipe :
 - Une équipe affichera ses forces (types forts contre l'adversaire), faiblesses (types désavantagés), des types des Pokémon sélectionnés.
 ## Objectifs secondaires
 ### Système de recherche pour créer son équipe
-Recherche de Pokémon :
 - Système de recherche intégré pour choisir des Pokémon en fonction de leurs noms, types, ou autres critères (ex. tier ou talent).
 ### Affichage des sprites des Pokémon
-Sprites des Pokémon :
 - Lors de la création ou de la modification d’une équipe, les sprites (images) des Pokémon sélectionnés doivent s’afficher.
 ### Ajout d’autres statistiques
-Statistiques supplémentaires :
 - Ajout des statistiques d’attaque, vitesse, ... pour chaque Pokémon dans une équipe.
 ### Gestion des attaques
-Attaques des Pokémon :
 - Ajouter une fonctionnalité pour gérer les attaques de chaque Pokémon. Cela inclut la sélection des attaques offensives qui influenceront la force globale de l'équipe.
